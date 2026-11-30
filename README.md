@@ -1,5 +1,7 @@
 # Online Retail II: revenue, retention and baskets with SQL
 
+![Project overview: Tableau dashboard and cohort retention from the SQL analysis](assets/cover.png)
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Ashhar-Hussain/retail-analytics-sql/blob/main/online_retail_sql_analytics.ipynb)
 ![SQL](https://img.shields.io/badge/SQL-DuckDB-FFF000) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB) ![Excel](https://img.shields.io/badge/Report-Excel-217346) ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
